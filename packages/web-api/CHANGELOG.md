@@ -1,5 +1,13 @@
 # @slack/web-api
 
+## 8.8.0
+
+### Minor Changes
+
+- a3c6462: feat(web-api): add [`admin.conversations.createForObjects`](https://docs.slack.dev/reference/methods/admin.conversations.createForObjects), [`admin.conversations.linkObjects`](https://docs.slack.dev/reference/methods/admin.conversations.linkObjects) and [`admin.conversations.unlinkObjects`](https://docs.slack.dev/reference/methods/admin.conversations.unlinkObjects) methods
+- 0b0c378: feat(web-api): add [`slackbot.feedback.list`](https://docs.slack.dev/reference/methods/slackbot.feedback.list) method
+- 95e65c6: feat(web-api): add [`slackbot.traces.list`](https://docs.slack.dev/reference/methods/slackbot.traces.list) method
+
 ## 8.7.0
 
 ### Minor Changes
